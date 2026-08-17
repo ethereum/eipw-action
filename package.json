@@ -6,7 +6,7 @@
   "main": "dist/index.js",
   "type": "module",
   "scripts": {
-    "build": "tsc --strict --noEmit && esbuild src/main.ts --bundle --platform=node --target=node20 --outfile=dist/index.js && shx cp node_modules/eipw-lint-js/eipw_lint_js_bg.wasm dist && echo { \\\"type\\\": \\\"commonjs\\\" } > dist/package.json",
+    "build": "tsc --strict --noEmit && esbuild src/main.ts --bundle --platform=node --target=node24 --outfile=dist/index.js && shx cp node_modules/eipw-lint-js/eipw_lint_js_bg.wasm dist && echo { \\\"type\\\": \\\"commonjs\\\" } > dist/package.json",
     "test": "prettier --check src/**/*.ts",
     "format": "prettier --write src/**/*.ts"
   },
